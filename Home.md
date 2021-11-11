@@ -1,3 +1,5 @@
+![Home - Spaceblock](https://i.imgur.com/7mq9G8C.png)
+
 Welcome to the official Centra Network - Survival wiki page. Navigate to pages using the categories and hyperlinks below. For more information, please visit [Official Centra Network Website](centranetwork.net).
 
 ### Important Links
@@ -9,4 +11,9 @@ Welcome to the official Centra Network - Survival wiki page. Navigate to pages u
 * [Instagram](https://www.instagram.com/centranetwork/)
 * [YouTube](https://bit.ly/YouTube_CN2)
 
-### Coming soon!
+## Getting Started
+* [Using the resource pack](https://github.com/rexysamuel/Spaceblock/wiki/Resource-Pack)
+* [Commands](https://github.com/rexysamuel/Spaceblock/wiki/Commands)
+
+## Tutorials and Features
+* [Coming Soon!]()
