@@ -2,3 +2,11 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/1JLnQH0/Screen-Shot-2021-11-12-at-3-08-13-PM.png" alt="Screen-Shot-2021-11-12-at-3-08-13-PM" border="0"></a>
 
 <a href="https://ibb.co/Qc4jLh0"><img src="https://i.ibb.co/mB3Fkdp/Screen-Shot-2021-11-12-at-3-04-22-PM-1.png" alt="Screen-Shot-2021-11-12-at-3-04-22-PM-1" border="0"></a>
+
+**Villager Location**
+
+<a href="https://ibb.co/9Yn53qY"><img src="https://i.ibb.co/LpS7hCp/Screen-Shot-2021-11-12-at-3-18-59-PM.png" alt="Screen-Shot-2021-11-12-at-3-18-59-PM" border="0"></a>
+
+[Heroes Sword - Overview](link)
+
+[![Heroes Sword - Overview](https://i.ibb.co/RpZWZ8H/Screen-Shot-2021-11-12-at-3-24-12-PM.png)](link)
