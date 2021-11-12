@@ -5,4 +5,6 @@ Bronze armor sets can be obtained by crafting [bronze ingots]() into armour at t
 <a href="https://ibb.co/xmVMmML"><img src="https://i.ibb.co/4sBjsjt/Screen-Shot-2021-11-12-at-12-42-58-PM.png" alt="Screen-Shot-2021-11-12-at-12-42-58-PM" border="0"></a>
 <a href="https://ibb.co/GPsks33"><img src="https://i.ibb.co/3hfWfYY/Screen-Shot-2021-11-12-at-12-43-03-PM.png" alt="Screen-Shot-2021-11-12-at-12-43-03-PM" border="0"></a>
 
+[oreingot-img]
+
 [fullset-img]
