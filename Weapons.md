@@ -1,0 +1,34 @@
+The Weapons Category contains various items which can be used as weapons
+
+## Table of Contents
+
+### Swords
+* [Mysterious Sword](https://github.com/syauqiarham/Survival/wiki/Mysterious-Sword)
+* [Heroes Axe]()
+* [Heroes Dagger]()
+* [Heroes Sword]()
+* [Basic Axe]()
+* [Basic Dagger]()
+* [Basic Sword]()
+
+### Shields
+* [End Shield]()
+  * [Engraved End Shield]()
+  * [Gilded End Shield]()
+* [Obsidian Shield]()
+* [Amethyst Shield]()
+* [Ruby Shield]()
+* [Turquoise Shield]()
+* [Fossil Shield]()
+* [Bronze Shield]()
+* [Spinel Shield]()
+
+### Bows
+* [End Bow]()
+  * [Astral Bow]()
+* [Advanced Crossbow]()
+
+### Staffs
+* [Basic Staff]()
+* [Basic Wand]()
+* [Witch Broom]()
