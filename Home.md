@@ -5,14 +5,14 @@ Welcome to the Official Centra Network - Survival wiki page. Navigate to pages u
 
 * [What Is Centra Network](https://github.com/rexysamuel/Survival/wiki/Centra-Network)
 * [How to Install Resource Pack](https://github.com/rexysamuel/Survival/wiki/Resource-Pack)
-* [Basic Commands]()
+* [Basic Commands](https://github.com/rexysamuel/Survival/wiki/Commands)
 * [Frequently Asked Questions (FAQ)]()
 
 ## Content / Item Categories
 
 
-* [Weapons]()
-* [Armours]()
+* [Weapons](https://github.com/rexysamuel/Survival/wiki/Weapons)
+* [Armours](https://github.com/rexysamuel/Survival/wiki/Armours)
 * [Resources]()
 * [Foods]()
 * [Cosmetics]()
