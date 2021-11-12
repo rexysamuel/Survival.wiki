@@ -12,4 +12,5 @@ To obtain, go to Black Market and trade [Buku Misterius (Terpecahkan)]() and two
 
 [Mysterious Sword - Overview](https://www.youtube.com/watch?v=08ztjaN_UHA)
 
-[![Mysterious Sword - Overview](https://i.ibb.co/C9bFVbX/Screen-Shot-2021-11-12-at-11-23-22-AM.png)](https://www.youtube.com/watch?v=08ztjaN_UHA)
+[![Mysterious Sword - Overview](https://i.ibb.co/Nn5nZHJ/Screen-Shot-2021-11-12-at-3-24-43-PM.png)](https://www.youtube.com/watch?v=08ztjaN_UHA)
+
