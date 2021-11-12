@@ -6,7 +6,7 @@ The Weapons Category contains various items which can be used as weapons
 * [Mysterious Sword](https://github.com/rexysamuel/Survival/wiki/Mysterious-Sword)
 * [Heroes Axe]()
 * [Heroes Dagger]()
-* [Heroes Sword]()
+* [Heroes Sword](https://github.com/rexysamuel/Survival/wiki/Heroes-Sword)
 * [Basic Axe]()
 * [Basic Dagger]()
 * [Basic Sword]()
