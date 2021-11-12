@@ -1,3 +1,6 @@
+Heroes Sword is a powerful, zealous sword that can emit lightning to targeted entity. The wielder of the sword gains permanent Regeneration I.
+
+To obtain, go to `/warp dungeon`, find **Hero Coin Trader** and trade Sack of Hero Coin (equal 30 [Hero Coin]())
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/1JLnQH0/Screen-Shot-2021-11-12-at-3-08-13-PM.png" alt="Screen-Shot-2021-11-12-at-3-08-13-PM" border="0"></a>
 
