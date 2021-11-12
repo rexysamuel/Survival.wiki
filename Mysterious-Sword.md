@@ -1,6 +1,6 @@
 Mysterious Sword is a sword that can be obtained from the [Black Market](). It has **Circular Slash** that can slash widely and knockbacked the entity around.
 
-To obtain, go to [black market]() and trade [Buku Misterius (Terpecahkan)]() and two [Mysterious Orb]()
+To obtain, go to Black Market and trade [Buku Misterius (Terpecahkan)]() and two [Mysterious Orb]()
 
 <a href="https://ibb.co/nswqndz"><img src="https://i.ibb.co/fYXVn64/Screen-Shot-2021-11-12-at-11-13-57-AM.png" alt="Screen-Shot-2021-11-12-at-11-13-57-AM" border="0"></a>
 
