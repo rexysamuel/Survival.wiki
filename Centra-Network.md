@@ -1,9 +1,9 @@
-Centra Network is a Survival-Mix Minecraft Server that brings unique gameplay and exciting experience like never before. 
+Founded in 2016, starting from a strong desire and dedication to build a different Minecraft server than usual, now Centra Network is here to have a variety of game genres with the highest quality of Minecraft Server Network from Indonesia. In Survival, the server brings unique gameplay and exciting experience like never before.
 
 # Features
 ## [Dungeons]()
 
-You can encounter and fight various types of monsters in the dungeon. Every monster has an item drop, you can craft RPG items with it. Currently there are two dungeons, Trial Island and Temple Of Hatshepsut. There will be more engaging dungeons in the future! 
+You can encounter and fight various types of monsters in the dungeon. Every monster has an item drop, you can craft RPG items with it. Currently, there are two dungeons, Trial Island and Temple Of Hatshepsut. There will be more engaging dungeons in the future! 
 
 **Trial Island**
 
@@ -29,7 +29,7 @@ There are many custom [ores, trees, and item]() that you can discover in this se
 
 ## Economy
 
-Players can earn in-game money through various methods. Just like in real life, money (known as cent or C) can be saved at bank and used to purchase items from other players. There are signshop, auction house, and trading system to support the economy.
+Players can earn in-game money through various methods. Just like in real life, money (known as Cent or C) can be saved at the bank and used to purchase items from other players. There are sign shops, auction houses, and trading systems to support the economy.
 
 <a href="https://ibb.co/phNJ6Xv"><img src="https://i.ibb.co/Y0Jp4j7/Screen-Shot-2021-11-12-at-12-23-04-AM.png" alt="Screen-Shot-2021-11-12-at-12-23-04-AM" border="0"></a>
 
