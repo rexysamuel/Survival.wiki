@@ -10,7 +10,7 @@ To obtain, go to `/warp dungeon`, find **Hero Coin Trader** and trade 3 Sack of 
 
 <a href="https://ibb.co/Qc4jLh0"><img src="https://i.ibb.co/mB3Fkdp/Screen-Shot-2021-11-12-at-3-04-22-PM-1.png" alt="Screen-Shot-2021-11-12-at-3-04-22-PM-1" border="0"></a>
 
-**Villager Location**
+**Trader Location**
 
 <a href="https://ibb.co/9Yn53qY"><img src="https://i.ibb.co/LpS7hCp/Screen-Shot-2021-11-12-at-3-18-59-PM.png" alt="Screen-Shot-2021-11-12-at-3-18-59-PM" border="0"></a>
 
