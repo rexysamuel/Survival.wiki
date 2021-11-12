@@ -4,7 +4,7 @@ Welcome to the Official Centra Network - Survival wiki page. Navigate to pages u
 ## Overview
 
 * [What Is Centra Network](https://github.com/rexysamuel/Survival/wiki/Centra-Network)
-* [How to Install Resource Pack]()
+* [How to Install Resource Pack](https://github.com/rexysamuel/Survival/wiki/Resource-Pack)
 * [Basic Commands]()
 * [Frequently Asked Questions (FAQ)]()
 
