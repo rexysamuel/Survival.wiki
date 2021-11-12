@@ -6,7 +6,7 @@ To obtain, go to Black Market and trade [Buku Misterius (Terpecahkan)]() and two
 
 <a href="https://ibb.co/Zh4bGNY"><img src="https://i.ibb.co/THjNYrb/Screen-Shot-2021-11-12-at-1-32-23-AM.png" alt="Screen-Shot-2021-11-12-at-1-32-23-AM" border="0"></a>
 
-**Black Market Trader**
+**Trader Location**
 
 <a href="https://ibb.co/92wdMq1"><img src="https://i.ibb.co/TRKNCH7/Screen-Shot-2021-11-12-at-11-14-06-AM.png" alt="Screen-Shot-2021-11-12-at-11-14-06-AM" border="0"></a>
 
