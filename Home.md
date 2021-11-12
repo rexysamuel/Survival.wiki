@@ -12,7 +12,7 @@ Welcome to the Official Centra Network - Survival wiki page. Navigate to pages u
 
 ## Overview
 
-* [About us](https://github.com/rexysamuel/Survival/wiki/Centra-Network)
+* [About us](https://github.com/rexysamuel/Survival/wiki/About-Us)
 * [Using the resource pack](https://github.com/rexysamuel/Survival/wiki/Resource-Pack)
 * [Commands](https://github.com/rexysamuel/Survival/wiki/Commands)
 * [Frequently Asked Questions (FAQ)]()
