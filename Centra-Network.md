@@ -27,7 +27,7 @@ There are many custom [ores, trees, and item]() that you can discover in this se
 
 <a href="https://ibb.co/9q4cYBW"><img src="https://i.ibb.co/dQpjKXD/Screen-Shot-2021-11-11-at-11-28-54-PM.png" alt="Screen-Shot-2021-11-11-at-11-28-54-PM" border="0"></a>
 
-# Economy
+## Economy
 
 Players can earn in-game money through various methods. Just like in real life, money (known as cent or C) can be saved at bank and used to purchase items from other players. There are signshop, auction house, and trading system to support the economy.
 
