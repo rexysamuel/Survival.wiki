@@ -28,7 +28,7 @@ Welcome to the Official Centra Network - Survival wiki page. Navigate to pages u
 * [Weapons](https://github.com/rexysamuel/Survival/wiki/Weapons)
 * [Armours](https://github.com/rexysamuel/Survival/wiki/Armours)
 * [Resources]()
-* [Foods]()
+* [Foods](https://github.com/rexysamuel/Survival/wiki/Foods)
 * [Cosmetics]()
 * [Miscellaneous]()
 * [Slimefun Wiki](https://github.com/Slimefun/Slimefun4/wiki/)
