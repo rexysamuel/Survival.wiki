@@ -17,8 +17,13 @@ Welcome to the Official Centra Network - Survival wiki page. Navigate to pages u
 * [Commands](https://github.com/rexysamuel/Survival/wiki/Commands)
 * [Frequently Asked Questions (FAQ)]()
 
-## Content / Item Categories
+## Content
 
+* [Dungeons]
+* [Trading with player]
+* [Setting up a signshop]
+
+## Item Categories
 
 * [Weapons](https://github.com/rexysamuel/Survival/wiki/Weapons)
 * [Armours](https://github.com/rexysamuel/Survival/wiki/Armours)
