@@ -2,9 +2,9 @@ Heroes Sword is a powerful, zealous greatsword that can emit lightning to target
 
 To obtain, go to `/warp dungeon`, find **Hero Coin Trader** and trade 3 Sack of Hero Coin (equal 30 [Hero Coin]())
 
-[Heroes Sword - Overview](link)
+[Heroes Sword - Overview](https://youtu.be/czFqCzmDF2c)
 
-[![Heroes Sword - Overview](https://i.ibb.co/wgY1hR2/Screen-Shot-2021-11-12-at-3-24-12-PM.png)](link)
+[![Heroes Sword - Overview](https://i.ibb.co/wgY1hR2/Screen-Shot-2021-11-12-at-3-24-12-PM.png)](https://youtu.be/czFqCzmDF2c)
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/1JLnQH0/Screen-Shot-2021-11-12-at-3-08-13-PM.png" alt="Screen-Shot-2021-11-12-at-3-08-13-PM" border="0"></a>
 
