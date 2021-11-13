@@ -1,4 +1,4 @@
-Heroes Sword is a powerful, zealous greatsword that can emit lightning to targeted entity. The wielder of the sword gains permanent Regeneration I.
+Heroes Sword is a powerful, zealous greatsword that can emit lightning to targeted entity. The wielder of the sword gains permanent Regeneration I. Heroes Sword has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and `/repair` command.
 
 To obtain, go to `/warp dungeon`, find **Hero Coin Trader** and trade 3 Sack of Hero Coin (equal 30 [Hero Coin]())
 
