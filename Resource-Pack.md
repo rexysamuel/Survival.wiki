@@ -1,3 +1,5 @@
+Survival has a custom resource pack that does not need to be installed, as the server can automatically enable it if you follows the steps below:
+
 ## For Automatic Installation:
 
 1. Open your multiplayer server list Minecraft, click Centra Network server, and click **Edit**.
