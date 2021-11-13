@@ -1,7 +1,7 @@
 There are several foods you can craft. Each food has its own effect. 
-* [Burger]()
-* [Taco]()
-* [Sushi Roll]()
+* [Burger](https://github.com/rexysamuel/Survival/wiki/Foods#burger)
+* [Taco](https://github.com/rexysamuel/Survival/wiki/Foods#taco)
+* [Sushi Roll](https://github.com/rexysamuel/Survival/wiki/Foods#sushi-roll)
 
 ![Foods](https://cdn.discordapp.com/attachments/909065615501828167/909065689598423060/Screen_Shot_2021-11-13_at_7.08.22_PM.png)
 
