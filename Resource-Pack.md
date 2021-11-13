@@ -1,6 +1,4 @@
-# How to Install Resource Pack
-
-## For Automatic Installation :
+## For Automatic Installation:
 
 1. Open your multiplayer server list Minecraft, click Centra Network server, and click **Edit**.
 
@@ -14,13 +12,10 @@
 
 ![](https://cdn.discordapp.com/attachments/882212874100031518/882324018932359268/tutorial_5.png)
 
-## For Manual Installation :
+## For Manual Installation:
 
-Download Link :
+You can install it manually by downloading our Resource Pack. For more information and up-to-date Resource Pack, please visit our [Discord](https://discord.com/invite/PSEGUUTWtW).
 
-**Survival**
-
-Minecraft Version 1.16: https://bit.ly/ResourcePack_Survival-CN3-v116
-
-Minecraft Version 1.17: https://bit.ly/ResourcePack_Survival-CN3-v117
-
+Resource Pack Update - 8 November 2021
+* Minecraft Version 1.16: [Survival v1.16](https://bit.ly/ResourcePack_Survival-CN3-v116)
+* Minecraft Version 1.17: [Survival v1.17](https://bit.ly/ResourcePack_Survival-CN3-v117)
