@@ -6,7 +6,8 @@ The Armor category contains x armor sets with various abilities
 
 * [Mysterious Armor Set]()
 * [Bronze Armor Set](https://github.com/rexysamuel/Survival/wiki/Bronze-Armor)
-* [Ruby Armor Set]()
+* [Ruby Armor Set](https://github.com/rexysamuel/Survival/wiki/Ruby-Armor)
+* [Emerald Armor Set](https://github.com/rexysamuel/Survival/wiki/Emerald-Armor)
 
 ### Others
 
