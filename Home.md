@@ -17,7 +17,7 @@ Welcome to the Official Centra Network - Survival wiki page. Navigate to pages u
 * [Commands](https://github.com/rexysamuel/Survival/wiki/Commands)
 * [Frequently Asked Questions (FAQ)]()
 
-## Content
+## Content / Features
 
 * [Dungeons]()
 * [Trading between players]()
