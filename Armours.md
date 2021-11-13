@@ -11,5 +11,5 @@ The Armor category contains x armor sets with various abilities
 
 ### Others
 
-* [Enchanted Demoniac Red Wings]()
+* [Enchanted Demoniac Red Wings](https://github.com/rexysamuel/Survival/wiki/Enchanted-Demoniac-Red-Wings)
 * [Ender Dragon Wings]()
