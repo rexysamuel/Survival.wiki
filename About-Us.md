@@ -7,32 +7,32 @@ You can encounter and fight various types of monsters in the dungeon. Every mons
 
 **Trial Island**
 
-<a href="https://ibb.co/khwRPc5"><img src="https://i.ibb.co/vJT7MzV/Screen-Shot-2021-11-11-at-11-01-14-PM.png" alt="Screen-Shot-2021-11-11-at-11-01-14-PM" border="0"></a>
+<img src="https://i.ibb.co/g67VDXB/Screen-Shot-2021-11-11-at-11-01-03-PM.png" alt="Screen-Shot-2021-11-11-at-11-01-03-PM" border="0">
 
-<a href="https://ibb.co/2jbVHcL"><img src="https://i.ibb.co/GVhYNC1/Screen-Shot-2021-11-11-at-11-03-52-PM.png" alt="Screen-Shot-2021-11-11-at-11-03-52-PM" border="0"></a>
+<img src="https://i.ibb.co/HG9ZZKB/Screen-Shot-2021-11-11-at-11-03-52-PM.png" alt="Screen-Shot-2021-11-11-at-11-03-52-PM" border="0">
 
 **Temple of Hatshepsut**
 
-<a href="https://ibb.co/gJg90fr"><img src="https://i.ibb.co/GRPpZ8d/Screen-Shot-2021-11-06-at-6-21-51-PM.png" alt="Temple Of Hatshepsut" border="0"></a>
+<img src="https://i.ibb.co/8Yp8MHM/Screen-Shot-2021-11-06-at-6-21-51-PM.png" alt="Screen-Shot-2021-11-06-at-6-21-51-PM" border="0">
 
-<a href="https://ibb.co/Drd6Ndg"><img src="https://i.ibb.co/Y0gK6gT/Screen-Shot-2021-11-06-at-1-44-51-PM.png" alt="Screen-Shot-2021-11-06-at-1-44-51-PM" border="0"></a>
+<img src="https://i.ibb.co/zZ9MbpR/Screen-Shot-2021-11-06-at-1-44-51-PM.png" alt="Screen-Shot-2021-11-06-at-1-44-51-PM" border="0">
 
 ## Custom Generates 
 
 There are many custom [ores, trees, and item]() that you can discover in this server. You can craft various [weapons]() and [armours]() with it
 
-<a href="https://ibb.co/5c8HBWz"><img src="https://i.ibb.co/s3wYyvD/Screen-Shot-2021-11-11-at-11-21-47-PM.png" alt="Screen-Shot-2021-11-11-at-11-21-47-PM" border="0"></a>
+<img src="https://i.ibb.co/sgygnh6/Screen-Shot-2021-11-11-at-11-21-47-PM.png" alt="Screen-Shot-2021-11-11-at-11-21-47-PM" border="0">
 
-<a href="https://ibb.co/d4HKJ6d"><img src="https://i.ibb.co/RTJH4Px/Screen-Shot-2021-11-11-at-11-25-35-PM.png" alt="Screen-Shot-2021-11-11-at-11-25-35-PM" border="0"></a>
+<img src="https://i.ibb.co/kqWpPR9/Screen-Shot-2021-11-11-at-11-25-35-PM.png" alt="Screen-Shot-2021-11-11-at-11-25-35-PM" border="0">
 
-<a href="https://ibb.co/9q4cYBW"><img src="https://i.ibb.co/dQpjKXD/Screen-Shot-2021-11-11-at-11-28-54-PM.png" alt="Screen-Shot-2021-11-11-at-11-28-54-PM" border="0"></a>
+<img src="https://i.ibb.co/0Q1qqyc/Screen-Shot-2021-11-11-at-11-28-54-PM.png" alt="Screen-Shot-2021-11-11-at-11-28-54-PM" border="0">
 
 ## Economy
 
 Players can earn in-game money through various methods. Just like in real life, money (known as Cent or C) can be saved at the bank and used to purchase items from other players. There are sign shops, auction houses, and trading systems to support the economy.
 
-<a href="https://ibb.co/phNJ6Xv"><img src="https://i.ibb.co/Y0Jp4j7/Screen-Shot-2021-11-12-at-12-23-04-AM.png" alt="Screen-Shot-2021-11-12-at-12-23-04-AM" border="0"></a>
+<img src="https://i.ibb.co/MVSDvyw/Screen-Shot-2021-11-12-at-12-23-04-AM.png" alt="Screen-Shot-2021-11-12-at-12-23-04-AM" border="0">
 
-<a href="https://ibb.co/8jSb7R5"><img src="https://i.ibb.co/4j52VDT/Screen-Shot-2021-11-12-at-12-22-26-AM.png" alt="Screen-Shot-2021-11-12-at-12-22-26-AM" border="0"></a>
+<img src="https://i.ibb.co/9shRKq8/Screen-Shot-2021-11-12-at-12-22-26-AM.png" alt="Screen-Shot-2021-11-12-at-12-22-26-AM" border="0">
 
-<a href="https://ibb.co/FmRMCn1"><img src="https://i.ibb.co/vV0GRDW/Screen-Shot-2021-11-12-at-12-19-42-AM.png" alt="Screen-Shot-2021-11-12-at-12-19-42-AM" border="0"></a>
+<img src="https://i.ibb.co/yhg4ZDc/Screen-Shot-2021-11-12-at-12-19-42-AM.png" alt="Screen-Shot-2021-11-12-at-12-19-42-AM" border="0">
