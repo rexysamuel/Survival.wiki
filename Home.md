@@ -19,9 +19,9 @@ Welcome to the Official Centra Network - Survival wiki page. Navigate to pages u
 
 ## Content
 
-* [Dungeons]
-* [Trading with player]
-* [Setting up a signshop]
+* [Dungeons]()
+* [Trading between players]()
+* [Setting up a signshop]()
 
 ## Item Categories
 
