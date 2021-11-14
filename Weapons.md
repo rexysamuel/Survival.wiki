@@ -17,11 +17,11 @@ The Weapons Category contains various items which can be used as weapons
   * [Gilded End Shield]()
 * [Obsidian Shield](https://github.com/rexysamuel/Survival/wiki/Obsidian-Shield)
 * [Amethyst Shield](https://github.com/rexysamuel/Survival/wiki/Amethyst-Shield)
-* [Ruby Shield]()
-* [Turquoise Shield]()
+* [Ruby Shield](https://github.com/rexysamuel/Survival/wiki/Ruby-Shield)
+* [Turquoise Shield](https://github.com/rexysamuel/Survival/wiki/Turquoise-Shield)
 * [Fossil Shield]()
 * [Bronze Shield]()
-* [Spinel Shield]()
+* [Spinel Shield](https://github.com/rexysamuel/Survival/wiki/Spinel-Shield)
 
 ### Bows
 * [End Bow]()
