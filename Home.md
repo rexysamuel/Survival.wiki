@@ -2,8 +2,8 @@
 Welcome to the Official Centra Network - Survival wiki page. Navigate to pages using the categories and hyperlinks below.
 
 ## Important Links
-* [Website](centranetwork.net)
-* [Store](store.centranetwork.net)
+* [Website](https://centranetwork.net)
+* [Store](https://centranetwork.net/store/)
 * [Facebook Official Group](https://www.facebook.com/groups/CentraNetwork)
 * [Facebook Official Page](https://www.facebook.com/centranetwork)
 * [Discord](https://discord.com/invite/PSEGUUTWtW)
