@@ -1,8 +1,8 @@
 
 # Content
 
-* [End Bow]()
-* [Astral Bow]()
+* [End Bow](https://github.com/rexysamuel/Survival/wiki/End-Bow#end-bow)
+* [Astral Bow](https://github.com/rexysamuel/Survival/wiki/End-Bow#astral-bow)
 
 ## End Bow
 
