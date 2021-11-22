@@ -26,8 +26,8 @@ The Weapons Category contains various items which can be used as weapons
 * [Spinel Shield](https://github.com/rexysamuel/Survival/wiki/Spinel-Shield)
 
 ### Bows
-* [End Bow]()
-  * [Astral Bow]()
+* [End Bow](https://github.com/rexysamuel/Survival/wiki/End-Bow)
+  * [Astral Bow](https://github.com/rexysamuel/Survival/wiki/End-Bow#astral-bow)
 * [Advanced Crossbow]()
 
 ### Staffs
