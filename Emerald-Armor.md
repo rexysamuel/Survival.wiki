@@ -1,4 +1,4 @@
-Emerald armor sets can be obtained by crafting **Emerald** into armour at the crafting table. Unlike minecraft armor in general, emerald armor has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and `/repair` command.
+Emerald armor sets can be obtained by crafting **Emerald** into armour at the crafting table. Unlike minecraft armor in general, emerald armor has its own durability and cannot be repaired with anvil, grindstone, and `/repair` command.
 
 <img src="https://i.ibb.co/y4bwh4w/Screen-Shot-2021-11-12-at-4-51-18-PM.png" alt="Screen-Shot-2021-11-12-at-4-51-18-PM" border="0">
 
