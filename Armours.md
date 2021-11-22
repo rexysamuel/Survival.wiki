@@ -9,7 +9,7 @@ The Armor category contains x armor sets with various abilities
 * [Bronze Armor Set](https://github.com/rexysamuel/Survival/wiki/Bronze-Armor)
 * [Ruby Armor Set](https://github.com/rexysamuel/Survival/wiki/Ruby-Armor)
 * [Emerald Armor Set](https://github.com/rexysamuel/Survival/wiki/Emerald-Armor)
-* [Aqua Aura Armor Set]()
+* [Aqua Aura Armor Set](https://github.com/rexysamuel/Survival/wiki/Aqua-Aura-Armor)
 
 ### Others
 
