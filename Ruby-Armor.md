@@ -1,4 +1,6 @@
-Ruby armor sets can be obtained by crafting [ruby]() into armour at the crafting table. Unlike minecraft armor in general, ruby armor has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and /repair command.
+Ruby armor sets can be obtained by crafting [ruby]() into armour at the crafting table. 
+
+Unlike minecraft armor in general, ruby armor has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and `/repair` command.
 
 <a href="https://ibb.co/dMjnrnH"><img src="https://i.ibb.co/g9ms3sc/Screen-Shot-2021-11-12-at-3-57-32-PM.png" alt="Screen-Shot-2021-11-12-at-3-57-32-PM" border="0"></a>
 
