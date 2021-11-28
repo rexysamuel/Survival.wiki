@@ -44,4 +44,4 @@ Astral Bow is an upgraded End Bow that has an increase in status and an addition
 
 To obtain, craft 8 [end ingots]() and one [End Bow]()
 
-[[https://cdn.discordapp.com/attachments/910878374933704775/910878540419973180/Screen_Shot_2021-11-15_at_8.33.11_PM.png|alt=Recipe - Astral Bow]]
+[[https://cdn.discordapp.com/attachments/910878374933704775/914334241951723520/unknown.png|alt=Recipe - Astral Bow]]
