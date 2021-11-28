@@ -1,6 +1,6 @@
 
 
-[![Mysterious Sword - Overview](https://i.ibb.co/Y0kSjmM/Screen-Shot-2021-11-12-at-3-24-43-PM.png)](https://www.youtube.com/watch?v=08ztjaN_UHA)
+[![Mysterious Sword - Overview](https://cdn.discordapp.com/attachments/909447565492232242/914329777853308968/Screen_Shot_2021-11-12_at_3.24.43_PM.png)](https://www.youtube.com/watch?v=08ztjaN_UHA)
 
 [Mysterious Sword - Overview](https://www.youtube.com/watch?v=08ztjaN_UHA)
 
@@ -8,7 +8,7 @@ Mysterious Sword, a weapon made with mysterious minerals, forged and sharpened b
 
 ## Ability
 
-<a href="https://ibb.co/Zh4bGNY"><img src="https://i.ibb.co/THjNYrb/Screen-Shot-2021-11-12-at-1-32-23-AM.png" alt="Screen-Shot-2021-11-12-at-1-32-23-AM" border="0"></a>
+[[https://cdn.discordapp.com/attachments/909447565492232242/914329788087431188/Screen_Shot_2021-11-12_at_1.32.23_AM.png|alt=Status - Mysterious Sword]]
 
 In addition to its high stats, the Mysterious Sword has an ability that can temporarily lower the intensity of tension while fighting.
 
@@ -29,5 +29,5 @@ To obtain, go to Black Market and trade [Buku Misterius (Terpecahkan)]() and two
 
 **Trader Location**
 
-<img src="https://i.ibb.co/G0TC1xJ/Screen-Shot-2021-11-12-at-11-14-06-AM.png" alt="Screen-Shot-2021-11-12-at-11-14-06-AM" border="0">
+[[https://cdn.discordapp.com/attachments/909447565492232242/914329848103731200/Screen_Shot_2021-11-12_at_11.14.06_AM.png|alt=Trader Location]]
 
