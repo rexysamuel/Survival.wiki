@@ -8,13 +8,13 @@ Mysterious Sword, a weapon made with mysterious minerals, forged and sharpened b
 
 ## Ability
 
-[[https://cdn.discordapp.com/attachments/909447565492232242/914329788087431188/Screen_Shot_2021-11-12_at_1.32.23_AM.png|alt=Status - Mysterious Sword]]
-
 In addition to its high stats, the Mysterious Sword has an ability that can temporarily lower the intensity of tension while fighting.
 
 ### Circular Slash
 
 **Circular Slash** is an ability that can slash widely and knock back the entity around. It deals considerable damage
+
+[[https://cdn.discordapp.com/attachments/909447565492232242/914329788087431188/Screen_Shot_2021-11-12_at_1.32.23_AM.png|alt=Status - Mysterious Sword]]
 
 <gif>
 
