@@ -1,17 +1,25 @@
-Heroes Sword is a powerful, zealous greatsword that can emit lightning to targeted entity. The wielder of the sword gains permanent Regeneration I. Heroes Sword has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and `/repair` command.
-
-To obtain, go to `/warp dungeon`, find **Hero Coin Trader** and trade 3 Sack of Hero Coin (equal 30 [Hero Coin]())
+[![Heroes Sword - Overview](https://cdn.discordapp.com/attachments/914334599247695872/914334751056343050/Screen_Shot_2021-11-12_at_3.24.12_PM.png)](https://youtu.be/czFqCzmDF2c)
 
 [Heroes Sword - Overview](https://youtu.be/czFqCzmDF2c)
 
-[![Heroes Sword - Overview](https://i.ibb.co/wgY1hR2/Screen-Shot-2021-11-12-at-3-24-12-PM.png)](https://youtu.be/czFqCzmDF2c)
+Heroes Sword is a powerful, zealous greatsword that can emit lightning to targeted entity. The wielder of the sword gains permanent Regeneration I. Heroes Sword has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and `/repair` command.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/1JLnQH0/Screen-Shot-2021-11-12-at-3-08-13-PM.png" alt="Screen-Shot-2021-11-12-at-3-08-13-PM" border="0"></a>
+## Ability
 
-<a href="https://ibb.co/Qc4jLh0"><img src="https://i.ibb.co/mB3Fkdp/Screen-Shot-2021-11-12-at-3-04-22-PM-1.png" alt="Screen-Shot-2021-11-12-at-3-04-22-PM-1" border="0"></a>
+### Smite
+
+Smite is a skill that strikes lightning at the targeted entity.
+
+[[https://cdn.discordapp.com/attachments/914334599247695872/914335653918048286/Screen_Shot_2021-11-12_at_3.04.22_PM_1.png|alt=Stats - Heroes Sword]]
+
+## Obtaining
+
+To obtain, go to `/warp dungeon`, find **Hero Coin Trader** and trade 3 Sack of Hero Coin (equal 30 [Hero Coin]())
+
+[[https://cdn.discordapp.com/attachments/914334599247695872/914334885299257354/Screen_Shot_2021-11-12_at_3.08.13_PM.png|alt=Obtaining - Heroes Sword]]
 
 **Trader Location**
 
-<img src="https://i.ibb.co/BgvH3Qh/Screen-Shot-2021-11-12-at-3-18-59-PM-1.png" alt="Screen-Shot-2021-11-12-at-3-18-59-PM-1" border="0">
+[[https://cdn.discordapp.com/attachments/914334531929120788/914337280347488286/Screen_Shot_2021-11-12_at_3.18.59_PM_1.png|alt=Trader Location]]
 
 
