@@ -10,6 +10,8 @@ Mysterious Sword, a weapon made with mysterious minerals, forged and sharpened b
 
 In addition to its high stats, the Mysterious Sword has an ability that can temporarily lower the intensity of tension while fighting.
 
+Mysterious Sword doesn't have durability (can't be broken/destroyed) and cannot be enchanted at Enchanting Table or Anvil.
+
 ### Circular Slash
 
 **Circular Slash** is an ability that can slash widely and knock back the entity around. It deals considerable damage
