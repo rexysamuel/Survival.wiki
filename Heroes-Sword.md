@@ -2,9 +2,11 @@
 
 [Heroes Sword - Overview](https://youtu.be/czFqCzmDF2c)
 
-Heroes Sword is a powerful, zealous greatsword that can emit lightning to targeted entity. The wielder of the sword gains permanent Regeneration I. Heroes Sword has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and `/repair` command.
+Heroes Sword is a powerful, zealous greatsword that can emit lightning to targeted entity. The wielder of the sword gains permanent Regeneration I. 
 
 ## Ability
+
+Heroes Sword has its own durability, and cannot be enchanted or repaired with anvil, grindstone, and `/repair` command.
 
 ### Smite
 
