@@ -36,6 +36,10 @@ Astral Bow is an upgraded End Bow that has an increase in status and an addition
 
 ## Ability
 
+### Blink
+
+Allows the user to move from the initial position as far as 8 blocks.
+
 ### Cursed Beam
 
 **Cursed Beam** is an ability that briefly reduces the vision range of player hit by it.
