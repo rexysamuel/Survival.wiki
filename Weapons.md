@@ -11,7 +11,7 @@ The Weapons Category contains various items which can be used as weapons
 * [Basic Dagger]()
 * [Basic Sword]()
 * [End Stone Sword]()
-* [End Eye Sword]()
+* [End Eye Sword](https://github.com/rexysamuel/Survival/wiki/Ender-Eye-Sword)
 
 ### Shields
 * [End Shield]()
