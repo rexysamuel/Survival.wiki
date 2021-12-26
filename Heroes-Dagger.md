@@ -1,4 +1,4 @@
-[![Heroes Dagger - Overview](https://cdn.discordapp.com/attachments/914334599247695872/919261870039388160/Heroes_Dagger.png)]()
+[![Heroes Dagger - Overview](https://cdn.discordapp.com/attachments/914334599247695872/924666709015662642/dagger_ref.png)]()
 
 [Heroes Dagger - Overview]()
 
