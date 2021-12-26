@@ -1,6 +1,6 @@
 
 
-[![Mysterious Sword - Overview](https://cdn.discordapp.com/attachments/909447565492232242/914329777853308968/Screen_Shot_2021-11-12_at_3.24.43_PM.png)](https://www.youtube.com/watch?v=08ztjaN_UHA)
+[![Mysterious Sword - Overview](https://cdn.discordapp.com/attachments/909447565492232242/924645364827578378/myst_new.png)](https://www.youtube.com/watch?v=08ztjaN_UHA)
 
 [Mysterious Sword - Overview](https://www.youtube.com/watch?v=08ztjaN_UHA)
 
