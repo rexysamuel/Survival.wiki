@@ -1,4 +1,4 @@
-[![Heroes Sword - Overview](https://cdn.discordapp.com/attachments/914334599247695872/914334751056343050/Screen_Shot_2021-11-12_at_3.24.12_PM.png)](https://youtu.be/czFqCzmDF2c)
+[![Heroes Sword - Overview](https://cdn.discordapp.com/attachments/914334599247695872/924669970372263956/sword_ref.png)](https://youtu.be/czFqCzmDF2c)
 
 [Heroes Sword - Overview](https://youtu.be/czFqCzmDF2c)
 
