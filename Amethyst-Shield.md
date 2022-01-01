@@ -3,6 +3,6 @@ A shield made of the mineral [amethyst](). The wielder of **Amethyst Shield** ga
 Unlike minecraft shield in general, Amethyst Shield has its own durability and cannot be repaired with anvil, grindstone, and `/repair` command.
 
 
-[[https://cdn.discordapp.com/attachments/909079139535978506/909089441329590322/Screen_Shot_2021-11-13_at_9.32.46_PM.png|alt=Amethyst Shield]]
+[[https://cdn.discordapp.com/attachments/909079139535978506/926723233531707392/unknown.png|alt=Amethyst Shield]]
 
 [[https://cdn.discordapp.com/attachments/909079139535978506/909089392864419890/Screen_Shot_2021-11-13_at_9.29.58_PM_1.png|alt=Recipe - Amethyst Shield]]
