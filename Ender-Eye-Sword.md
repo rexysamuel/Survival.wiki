@@ -23,6 +23,6 @@ Allows the user to move from the initial position as far as 8 blocks.
 
 ## Obtaining
 
-To obtain, craft craft 32 [Enchanted Ender Eye]() and 8 [End Ingot]()
+To obtain, craft 32 [Enchanted Ender Eye]() and 8 [End Ingot]()
 
 [[https://cdn.discordapp.com/attachments/910878374933704775/919614651581468702/Ender_Eye_Recipes.png|alt=Recipes - Ender Eye Sword]]
