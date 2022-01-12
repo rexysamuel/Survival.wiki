@@ -17,3 +17,4 @@ The Armor category contains x armor sets with various abilities
 * [Ender Dragon Wings](https://github.com/rexysamuel/Survival/wiki/Ender-Dragon-Wings)
 * [Rocky Head]()
 * [Pharaoh Head]()
+* [Demoniac Ring]()
