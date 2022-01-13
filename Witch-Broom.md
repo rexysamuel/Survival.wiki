@@ -2,4 +2,16 @@
 
 [Witch Broom - Overview](link)
 
+Inherited by the great-grandmother of witches for generations, Witch Broom is a dreadful weapon that strikes enemies from distances and can hit several enemies at once. Its power is a curse, and only the eligible soul can handle the malice aura of the weapon's enchantment.
+
+## Ability
+
+Witch Broom doesn't have durability (can't be broken/destroyed) and cannot be enchanted at Enchanting Table or Anvil.
+
+### Sparkle
+
+### Holy Missile
+
+[[https://cdn.discordapp.com/attachments/919997977962106911/931061207455121438/broom_stats.png|alt=Stats - Witch Broom]]
+
 # Coming Soon!
