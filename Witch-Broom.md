@@ -10,8 +10,16 @@ Witch Broom doesn't have durability (can't be broken/destroyed) and cannot be en
 
 ### Sparkle
 
+A long-range spark attack that can hit nearby enemies at once.
+
 ### Holy Missile
 
+Firing missile that has considerable damage, but rather slow.
+
 [[https://cdn.discordapp.com/attachments/919997977962106911/931061207455121438/broom_stats.png|alt=Stats - Witch Broom]]
+
+## Obtaining 
+
+Witch Broom was acquired during a Halloween event.
 
 # Coming Soon!
