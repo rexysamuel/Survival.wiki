@@ -16,7 +16,7 @@ Mysterious Sword doesn't have durability (can't be broken/destroyed) and cannot 
 
 **Circular Slash** is an ability that can slash widely and knock back the entity around. It deals considerable damage
 
-[[https://cdn.discordapp.com/attachments/909447565492232242/914329788087431188/Screen_Shot_2021-11-12_at_1.32.23_AM.png|alt=Status - Mysterious Sword]]
+[[https://cdn.discordapp.com/attachments/909447565492232242/931063695574990908/stat_myst_sw.png]]
 
 <gif>
 
