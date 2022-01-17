@@ -14,7 +14,7 @@ The Armor category contains x armor sets with various abilities
 ### Off-Hand
 
 * [Demoniac Ring]()
-* [End Ring]()
+* [End Ring](https://github.com/rexysamuel/Survival/wiki/End-Ring)
 
 ### Others
 
