@@ -8,7 +8,7 @@
 
 [[https://cdn.discordapp.com/attachments/910878374933704775/929710159515771000/2022-01-03_11.37.09.png|alts=End Bow]]
 
-**End Bow** is a bow made with mineral [end ingots]() that can only be found in the end world. The strength obtained from the purple enderman particles, examined and developed so that a powerful bow is formed. End bow can be evolved to be even stronger, which is called [Astral Bow]().
+**End Bow** is a bow made with mineral [end ingots]() that can only be found in the end world. The strength obtained from the purple enderman particles, examined and developed so that a powerful bow is formed. End bow can be evolved to be even stronger, which is called [Astral Bow](https://github.com/rexysamuel/Survival/wiki/End-Bow#astral-bow).
 
 ## Ability
 
