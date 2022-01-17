@@ -34,3 +34,8 @@ The Weapons Category contains various items which can be used as weapons
 * [Basic Staff]()
 * [Basic Wand]()
 * [Witch Broom]()
+
+### Off-Hand
+
+* [Demoniac Ring](https://github.com/rexysamuel/Survival/wiki/Demoniac-Ring)
+* [End Ring](https://github.com/rexysamuel/Survival/wiki/End-Ring)
