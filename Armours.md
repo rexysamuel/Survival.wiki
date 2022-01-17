@@ -11,6 +11,11 @@ The Armor category contains x armor sets with various abilities
 * [Emerald Armor Set](https://github.com/rexysamuel/Survival/wiki/Emerald-Armor)
 * [Aqua Aura Armor Set](https://github.com/rexysamuel/Survival/wiki/Aqua-Aura-Armor)
 
+### Off-Hand
+
+* [Demoniac Ring]()
+* [End Ring]()
+
 ### Others
 
 * [Enchanted Demoniac Red Wings](https://github.com/rexysamuel/Survival/wiki/Enchanted-Demoniac-Red-Wings)
