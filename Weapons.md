@@ -33,7 +33,7 @@ The Weapons Category contains various items which can be used as weapons
 ### Staffs
 * [Basic Staff]()
 * [Basic Wand]()
-* [Witch Broom]()
+* [Witch Broom](https://github.com/rexysamuel/Survival/wiki/Witch-Broom)
 
 ### Off-Hand
 
