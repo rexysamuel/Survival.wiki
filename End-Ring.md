@@ -14,4 +14,4 @@ An ender dragon soul accumulated in crystalline minerals, then forged into a rin
 
 ## Obtaining
 
-End Ring is obtained after defeating Ender Dragon, having a very small drop rate.
+End Ring is obtained after defeating ender dragon, having a very small drop rate.
