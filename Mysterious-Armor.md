@@ -7,8 +7,6 @@
 
 ## Ability
 
-Here are some of the ability that the mysterious armor has :
-
 ### Shadow Veil
 
 **Shadow Veil** is the Mysterious Hood's ability that makes players invisible, being immune to any incoming damage. This ability lasts five seconds but will be stopped if the player attacks an entity.
