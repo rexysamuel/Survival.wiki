@@ -2,7 +2,7 @@
 
 [End Ring - Overview]()
 
-An ender dragon soul accumulated in crystalline minerals, then forged into a ring that strengthened its user. A powerful force awaits his master.
+The ender dragon soul accumulated in crystalline minerals, then forged into a ring that strengthened its user. A powerful force awaits his master.
 
 ## Ability
 
